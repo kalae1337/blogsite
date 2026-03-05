@@ -17,7 +17,7 @@
             <h2 class logo>Blog</h2>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#homepage">Homepage</a></li>
-                <li><a href="#myaccount">My Account</a></li>
+                <li><a href="login.html">Login</a></li>
             </ul>
             <div class="nav-actions">
                 <button id="themeToggle">⋆.˚ ☾ .⭒˚</button>
@@ -31,9 +31,12 @@
     <div class="createPost glass">
 
       <h2>Share <span id="typing"></span></h2>
-      <textarea placeholder="Type here" id="postText"></textarea>
-      <br>
-      <button>Post</button>
+      <div class="typingtemplate">
+        <input type="text" placeholder="Type here">
+        <br>
+        <button class="btn postbtn">Post</button>
+        <button class="btn draftbtn">Save as draft</button>
+      </div>
     </div>
 
     <h2>Posts</h2>
