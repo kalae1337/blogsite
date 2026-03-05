@@ -9,16 +9,47 @@
 </head>
 <body>
     
-    <div class="login mx-auto">
-      <h1>Login</h1>
-      <label for="input" class="text"> username: </label>
-      <input type="text" placeholder="Type here..." name="input" class="input">
-      
-      <label for="input" class="text"> password: </label>
-      <input type="password" placeholder="Type here..." name="input" class="input">
-      <br>
+    <header>
+        <nav class="navbar">
+            <h2 class logo>Blog</h2>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Homepage</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeToggle">⋆.˚ ☾ .⭒˚</button>
+                <div class="hamburger" id="hamburger">
+                    &#9776;
+                </div>
+            </div>
+        </nav>
+    </header>
 
-      <a href="http://">Forgot password?</a>
+    <div class="login mx-auto">
+        <h1>Login</h1>
+        <label for="input" class="text"> username: </label>
+        <input type="text" placeholder="Type here..." name="input" class="input">
+        
+        <label for="input" class="text"> password: </label>
+        <input type="password" placeholder="Type here..." name="input" class="input">
+
+        <button class="btn-grad">Login</button>
+        
+        <br>
+
+        <div class="checkbox">
+            <input type="checkbox" name="cb" id="cb-47" />
+            <label for="cb-47">Remember me</label>
+        </div>
+        
+        <a href="http://">Forgot password?</a>
+
+            <button class="btn-grad">Sign up</button>
     </div>
+
+  <script src="bootstrap.js"></script>
+  <script src="posting.js"></script>  
+  <script src="nav.js"></script>  
+  <script src="theme.js"></script>  
 </body>
 </html>
