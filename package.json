@@ -1,0 +1,20 @@
+{
+  "name": "blogsite",
+  "version": "0.0.0",
+  "scripts": {
+    "start": "browser-sync start --config bs-config.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "browser-sync": "^3.0.3"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "sqlite3": "^5.1.7"
+  }
+}
